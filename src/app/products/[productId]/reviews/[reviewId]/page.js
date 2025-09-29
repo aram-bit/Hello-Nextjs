@@ -1,9 +1,9 @@
 import React from 'react'
 
-function ReviewDetail() {
+function Review({params}) {
   return (
-    <div>ReviewDetail</div>
+    <div>Review {params.reviewId} for product {params.productId}</div>
   )
 }
 
-export default ReviewDetail
+export default Review
